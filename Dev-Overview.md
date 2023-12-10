@@ -1,3 +1,6 @@
+## Architecture
+
+<img src="https://github.com/tejado/Authorizer/assets/3774136/fb8c96ac-7365-453d-bd38-e487cc295923" data-canonical-src="https://github.com/tejado/Authorizer/assets/3774136/fb8c96ac-7365-453d-bd38-e487cc295923.png" width="700"/>
 
 ## Java Packages
 | Package/Folder | Description |
